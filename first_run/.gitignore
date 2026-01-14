@@ -1,0 +1,5 @@
+# Ignore all .terraform folders
+**/.terraform/
+
+# Ignore provider binaries (optional)
+**/windows_amd64/
